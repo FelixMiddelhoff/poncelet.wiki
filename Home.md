@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the poncelet wiki. This is a growing FAQ seeded from common
 questions — if yours isn't answered below,
 [open an issue](https://github.com/FelixMiddelhoff/poncelet/issues) and
