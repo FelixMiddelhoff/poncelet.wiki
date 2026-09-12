@@ -10,6 +10,10 @@ and the [cookbook](https://github.com/FelixMiddelhoff/poncelet/blob/main/docs/co
 for copy-pasteable recipes. This wiki is for the questions those don't
 answer directly.
 
+**[The BitExact FMA bug hunt](BitExact-FMA-Bug-Hunt) —** a real cross-platform
+determinism bug hunt: a "fixed" digest that turned out to be proof of the
+wrong fix, and an Apple-Clang `-O0` gap that ignored `-ffp-contract=off`.
+
 ---
 
 ## Which engine binding should I use?
